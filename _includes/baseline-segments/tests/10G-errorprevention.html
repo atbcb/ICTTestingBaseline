@@ -1,13 +1,20 @@
-<h3>10.G Test Procedure for Error Prevention (Legal, Financial, Data)</h3>
+<h3 id="10g-test-procedure-for-error-prevention-legal-financial-data">10.G Test Procedure for Error Prevention (Legal, Financial, Data)</h3>
 
-<strong>Baseline Test ID:</strong> 10.G-ErrorPrevention
-<h4>Identify Content</h4>
+<strong>Baseline Test ID:</strong> {{ page.source }}-10.G-ErrorPrevention
+<h4 id="identify-content">Identify Content</h4>
 <p id="d10gIC">Document that causes legal commitments or financial transactions for the user to occur, that modify or delete user-controllable data in data storage systems, or that submit user test responses.</p>
 
-<h4>Test Instructions</h4>
+<h4 id="test-instructions">Test Instructions</h4>
 <ol id="d10gTI">
     <li id="d10gTI-1">Complete the form components necessary to submit. Include errors.</li>
+    <li id="10gTI-2">Check that at least one of the following is true [SC 3.3.4]:
+        <ol>
+            <li id="10gTI-2i">Reversible: Submissions are reversible.</li>
+            <li id="10gTI-2ii">Checked: Data entered by the user is checked for input errors and the user is provided an opportunity to correct them.</li>
+            <li id="10gTI-2iii">Confirmed: A mechanism is available for reviewing, confirming, and correcting information before finalizing the submission.</li>
+        </ol>
+    </li>
 </ol>
 
-<h4>Test Results</h4>
-<p id="d10gTR">If any of the above checks fail, then Baseline Test 10.G-ErrorPrevention fails.</p>
+<h4 id="test-results">Test Results</h4>
+<p id="d10gTR">If any of the above checks fail, then Baseline Test {{ page.source }}-10.G-ErrorPrevention fails.</p>

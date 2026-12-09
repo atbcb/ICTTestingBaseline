@@ -1,10 +1,10 @@
-<h3>6.B Test Procedure for Images with an empty text alternative</h3>
+<h3 id="6b-test-procedure-for-images-with-an-empty-text-alternative">6.B Test Procedure for Images with an empty text alternative</h3>
 <strong>Baseline Test ID:</strong> {{ page.source }}-6.B-DecorativeImage
 
-<h4>Identify Content</h4>
+<h4 id="identify-content">Identify Content</h4>
 <p id="6bIC">Identify any image {% if page.source == "Web" %}(i.e., <code>img</code> element, or element with <code>role="img"</code>, or element that includes a CSS background image){% elsif page.source == "Doc" %}(including a background image){% endif %} that has an empty text alternative. </p>
 
-<h4>Test Instructions</h4>
+<h4 id="test-instructions">Test Instructions</h4>
 
 <ol>
 <li id="6bTI-1">Check that the empty text alternative has been programmatically assigned using one of the following techniques [SC 1.1.1]:
@@ -42,5 +42,5 @@
 {% endif %}
 </ol>
 
-<h4>Test Results</h4>
+<h4 id="test-results">Test Results</h4>
 <p id="6bTR">If any of the above checks fail, then Baseline Test {{ page.source }}-6.B-DecorativeImage fails.</p>
