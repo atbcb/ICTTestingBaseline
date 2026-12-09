@@ -1,5 +1,5 @@
 <h3 id="12a-test-procedure-for-data-table-roles">12.A Test Procedure for Data Table Roles</h3>
-<strong>Baseline Test ID:</strong> 12.A-DataTableRole
+<strong>Baseline Test ID:</strong> {{ page.source }}-12.A-DataTableRole
 
 <h4 id="identify-content">Identify Content</h4>
 <p id="12aIC">Content/data that is visually presented in a table, arranged in rows and columns, where the content is not in a meaningful sequence when linearized.</p>
@@ -7,18 +7,37 @@
 <p>Note: Linearization of table content is the presentation of a table’s two-dimensional content in one-dimensional order of the content in the source, beginning with the first cell in the first row and ending with the last cell in the last row, from left to right, top to bottom.</p>
 
 <h4 id="test-instructions">Test Instructions</h4>
+{% if page.source == "Web" %}
 <ol id="12aTI">
     <li id="12aTI-1">Table: Check that the data table has a programmatic role of "table" using one of the following techniques. If more than one technique is used, select the first role explicitly defined and perform the remaining tests using that selection. [SC 4.1.2]:
         <ul>
-            <li>HTML <code>&lt;table&gt;</code> that does not have an explicitly defined role attribute that changes its role from table, such as <code>role="presentation"</code> or <code>role="none"</code>.</li>
-            <li>ARIA <code>role="table"</code></li>
-            <li>ARIA <code>role="grid"</code></li>
+            <li>HTML <code>&lt;table&gt;</code> that does not have an explicitly defined role attribute that changes its role from table, such as <code>role="presentation"</code> or <code>role="none"</code>.</li>
+            <li>ARIA <code>role="table"</code></li>
+            <li>ARIA <code>role="grid"</code></li>
             <li>ARIA <code>role="treegrid"</code></li>
         </ul>
     </li>
-    <li id="12aTI-2">Table data cell: For the technique used, check that each data cell is programmatically assigned a role of cell and within a parent element with a role of row [SC 4.1.2].</li>
-    <li id="12aTI-3">Table header cell: For the technique used, check that each header cell is programmatically assigned a role of header and within a parent row element [SC 4.1.2].</li>
+    <li id="12aTI-2">Table data cell: For the technique used, check that each data cell is programmatically assigned a role of cell and within a parent element with a role of row [SC 4.1.2]:
+        <ul>
+            <li>For HTML <code>&lt;table&gt;</code>: the <code>&lt;td&gt;</code> cell must be within a parent <code>&lt;tr&gt;</code> row element.</li>
+            <li>For ARIA <code>role="table"</code>: the data cell element with <code>role="cell"</code> must be within a parent element with <code>role="row"</code>.</li>
+            <li>For ARIA <code>role="grid"</code> or ARIA <code>role="treegrid"</code>: the data cell element with <code>role="gridcell"</code> is within a parent element with <code>role="row"</code>.</li>
+        </ul>
+    </li>
+    <li id="12aTI-3">Table header cell: For the technique used, check that each header cell is programmatically assigned a role of header and within a parent row element [SC 4.1.2]:
+        <ul>
+            <li>For HTML <code>&lt;table&gt;</code>: the <code>&lt;th&gt;</code> header must be within a parent <code>&lt;tr&gt;</code> row element.</li>
+            <li>For an ARIA <code>role="table"</code>, ARIA <code>role="grid"</code> or <code>role="treegrid"</code>: each element with <code>role="columnheader"</code> or <code>role="rowheader"</code> must be within a parent element with <code>role="row"</code>.</li>
+        </ul>
+    </li>
 </ol>
+{% elsif page.source == "Doc" %}
+<ol id="d12aTI">
+    <li id="d12aTI-1">Check that each data table has programmatically assigned a table role. [SC 4.1.2]</li>
+    <li id="d12aTI-2">Check that each data cell is programmatically assigned a data cell role. [SC 4.1.2]</li>
+    <li id="d12aTI-3">Identify all column and row headers for each data cell. Check that each header cell is programmatically assigned a role of header. [SC 4.1.2]</li>
+</ol>
+{% endif %}
 
 <h4 id="test-results">Test Results</h4>
-<p id="12aTR">If any of the above tests fail, Baseline Test 12.A-DataTableRole fails.</p>
+<p id="12aTR">If any of the above tests fail, Baseline Test {{ page.source }}-12.A-DataTableRole fails.</p>
