@@ -3,7 +3,7 @@
 <strong>Test ID:</strong> {{ page.source }}-2.C-OnFocus
 
 <h4 id="identify-content">Identify Content</h4>
-<p id="2aIC">Keyboard accessible {% if page.source == "Web" %}interface{% elsif page.source == "Doc" %}document{% endif %} components (e.g., links, form fields, drop-down menus, show/hide content, tree views, {% if page.source == "Doc" %}and {% endif %}pop ups{% if page.source == "Web" %}/light boxes, frames, iframes){% endif %}.</p>
+<p id="2aIC">Keyboard accessible {% if page.source == "Web" %}interface{% elsif page.source == "Doc" %}document{% endif %} components (links, form fields, drop-down menus, show/hide content, tree views, {% if page.source == "Doc" %}and {% endif %}pop ups{% if page.source == "Web" %}/light boxes, frames, iframes{% endif %}, etc.).</p>
 
 <h4 id="test-instructions">Test Instructions</h4>
 <ol id="2cTI">
@@ -12,7 +12,7 @@
     Examples of a change of context include:
         <ul>
             <li>Form submitted automatically when a component receives focus</li>
-            <li>New application window launched when a component receives focus</li>
+            <li>New {% if page.source == "Web" %}windows {% elsif page.source == "Doc" %}document window or browser {% endif %} launched when a component receives focus</li>
             <li>Focus automatically moved to another component</li>
         </ul></li>
 </ol>
