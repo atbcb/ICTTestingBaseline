@@ -11,11 +11,11 @@ The following sufficient techniques and/or common failures were considered when 
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F3">F3: Using CSS to include images that convey important information</a></li>
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F20">F20: Failure of Success Criterion 1.1.1 and 4.1.2 due to not updating text alternatives when changes to non-text content occur</a></li>
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F30">F30: Failure of Success Criterion 1.1.1 due to using text alternatives that are not alternatives (e.g., filenames or placeholder text)</a></li>
-	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F38">F38: Failure of Success Criterion 1.1.1 due to not marking up decorative images in HTML</a> in a way that allows assistive technology to ignore them</li>
-	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F39">F39: Failure of Success Criterion 1.1.1 due to providing a text alternative that is not null (e.g., alt="spacer" or alt="image")</a> for images that should be ignored by assistive technology</li>
-	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F65">F65: Failure of Success Criterion 1.1.1 due to omitting the alt attribute or text alternative</a> on img elements, area elements, and input elements of type = "image"</li>
+	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F38">F38: Failure of Success Criterion 1.1.1 due to not marking up decorative images in HTML in a way that allows assistive technology to ignore them</a></li>
+	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F39">F39: Failure of Success Criterion 1.1.1 due to providing a text alternative that is not null (e.g., alt="spacer" or alt="image") for images that should be ignored by assistive technology</a></li>
+	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/failures/F65">F65: Failure of Success Criterion 1.1.1 due to omitting the alt attribute or text alternative on img elements, area elements, and input elements of type = "image"</a></li>
 {% if page.source == "Doc" %}
-	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/general/G94">G94: Providing short text alternative for non-text content</a> that serves the same purpose and presents the same information as the non-text content</li>
+	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/general/G94">G94: Providing short text alternative for non-text contentthat serves the same purpose and presents the same information as the non-text content</a></li>
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/general/G95">G95: Providing short text alternatives that provide a brief description of the non-text content</a></li>
 {% endif %}
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/general/G143">G143: Providing a text alternative that describes the purpose of the CAPTCHA</a></li>
