@@ -1,3 +1,3 @@
 ### Limitations, Assumptions, or Exceptions
 
-None.
+None
