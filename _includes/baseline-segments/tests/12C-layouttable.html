@@ -1,0 +1,29 @@
+<h3 id="12c-test-procedure-for-layout-tables">12.C Test Procedure for Layout Tables</h3>
+<strong>Baseline Test ID:</strong> {{ page.source }}-12.C-LayoutTable
+
+<h4 id="identify-content">Identify Content</h4>
+<p id="12cIC">All content/data visually presented in a table that retains any meaningful sequence when linearized.</p>
+
+<h4 id="test-instructions">Test Instructions</h4>
+{% if page.source == "Web" %}
+<ol id="12cTI">
+    <li id="12cTI-1">Check that the table used purely for layout purposes [SC 4.1.2]:
+        <ol>
+            <li id="12cTI-1a">Does <strong>NOT</strong> designate the layout as a table using ARIA role="table" and associated ARIA table attributes.</li>
+            <li id="12cTI-1b">Does <strong>NOT</strong> include HTML table heading elements and/or associated attributes (e.g, <code>&lt;th&gt;</code>, summary, <code>&lt;caption&gt;</code>, <code>scope</code>, and/or <code>headers</code>) <strong>UNLESS</strong> at least one of the following is true:
+            <ol>
+                <li id="12cTI-1bi">the HTML <code>&lt;table&gt;</code> has <code>role="presentation"</code></li>
+                <li id="12cTI-1bii">the HTML <code>&lt;table&gt;</code> has <code>role="none"</code></li>
+            </ol></li>
+            <li id="12cTI-1c">Does <strong>NOT</strong> have any elements with <code>role="columnheader"</code> or <code>role="rowheader"</code>. Because these roles are explicit, applying <code>role="presentation"</code> or <code>role="none"</code> to a parent element would not be inherited (per <a href="https://www.w3.org/TR/wai-aria-1.3/#conflict_resolution_presentation_none">Presentational Roles Conflict Resolution</a>, "If an allowed child element has an explicit non-presentational role, user agents MUST ignore an inherited presentational role and expose the element with its explicit role".)</li>
+        </ol>
+    </li>
+</ol>
+{% elsif page.source == "Doc" %}
+<ol id="d12cTI">
+    <li id="d12cTI-1">Check that the table used purely for layout purposes does <strong>NOT</strong> include data table heading elements and/or associated attributes (e.g., row or column headers, summary, caption, scope). [SC 4.1.2]</li>
+</ol>
+{% endif %}
+
+<h4 id="test-results">Test Results</h4>
+<p id="12cTR">If any of the above checks fail, then Baseline Test {{ page.source }}-12.C-LayoutTable fails.</p>

@@ -3,11 +3,36 @@ title: "7. Sensory Characteristics (Docs)"
 order-number: 8
 toc-group: baseline-docs
 banner-title: "Baseline for Documents"
+source: Doc
 ---
 
 ## 7. Sensory Characteristics
 
-### Accessibility Requirements
+<!-- ### Accessibility Requirements -->
+{% include baseline-segments/acc-reqs/07-sensorychars-acc-reqs.md %}
+
+<!-- ### Test Method Rationale -->
+{% include baseline-segments/test-method-rationales/07-sensory-tmr.html %}
+
+<!-- ### Limitations, Assumptions, or Exceptions -->
+{% include baseline-segments/lim-assmpt-except/07-sensory-lae.md %}
+
+<!-- ### 7.A Test Procedure for Use of Color -->
+{% include baseline-segments/tests/7A-color.html %}
+
+<!-- ### 7.B Test Procedure for Sensory Characteristics -->
+{% include baseline-segments/tests/7B-sensorycharacteristics.html %}
+
+<!-- ### 7.C Test Procedure for Audible Cues -->
+{% include baseline-segments/tests/7C-audiblecues.html %}
+
+<!-- ### Advisory: Tips for streamlined test processes -->
+{% include baseline-segments/advisory/07-sensory-adv.html %}
+
+<!-- ### WCAG 2.2 Techniques -->
+{% include baseline-segments/wcag-techs/07-sensory-wcag.md %}
+
+<!-- ### Accessibility Requirements
 
 -   [WCAG2 SC 1.1.1 Non-Text](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content) -- All non-text content that is presented to the user has a text alternative that serves the equivalent purpose, except for \[specific\] situations.
 -   [WCAG SC 1.3.3 Sensory Characteristics](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics) -- Instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, size, visual location, orientation, or sound.
@@ -124,3 +149,4 @@ The following sufficient techniques and/or common failures were considered when 
 -   [G111: Using color and pattern](https://www.w3.org/WAI/WCAG22/Techniques/general/G111)
 -   [G182: Ensuring that additional visual cues are available when text color differences are used to convey information](https://www.w3.org/WAI/WCAG22/Techniques/general/G182)
 -   [G205: Including a text cue for colored form control labels](https://www.w3.org/WAI/WCAG22/Techniques/general/G205)
+ -->

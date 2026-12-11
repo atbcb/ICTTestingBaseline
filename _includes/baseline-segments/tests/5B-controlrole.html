@@ -1,0 +1,19 @@
+<h3 id="5b-test-procedure-for-control-role">5.B Test Procedure for Control Role</h3>
+
+<strong>Baseline Test ID:</strong> {{ page.source }}-5.B-ControlRole
+
+<h4 id="identify-content">Identify Content</h4>
+<p id="5bIC">Identify user controls for a distinct function that have an explicit role attribute{% if page.source == "Web" %} (<code>role="[value]"</code>){% endif %}. Examples include forms, links, and toggle controls.</p>
+
+<h4 id="test-instructions">Test Instructions</h4>
+<ol id="5bcTI">
+	<li id="5bTI-1">Check that the role of the user control is valid and appropriate for its function. [SC 4.1.2]
+		{% if page.source == "Web" %}<ul>
+			<li>Only the roles listed in <a href="https://www.w3.org/TR/wai-aria/#widget_roles">Accessible Rich Internet Applications (WAI-ARIA) Section 5.3.2 Widget Roles</a> are valid for user controls.</li>
+		</ul>{% endif %}
+	</li>
+</ol>
+
+<h4 id="test-results">Test Results</h4>
+
+<p id="5bTR">If any of the above checks fail, then Baseline Test {{ page.source }}-5.B-ControlRole fails.</p>
