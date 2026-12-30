@@ -8,4 +8,8 @@ The following sufficient techniques and/or common failures were considered when 
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/html/H43">H43: Using id and headers attributes to associate data cells with header cells in data tables</a></li>
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/html/H51">H51: Using table markup to present tabular information</a></li>
 	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/html/H63">H63: Using the scope attribute to associate header cells and data cells in data tables</a></li>
+	{% if page.source == "Doc" %}
+	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF6">PDF6: Using table elements for table markup in PDF Documents</a></li>
+	<li><a href="https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF20">PDF20: Using Adobe Acrobat Pro\'s Table Editor to repair mistagged tables</a></li>
+	{% endif %}
 </ul>
