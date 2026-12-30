@@ -2,7 +2,7 @@
 
 <strong>Baseline Test ID:</strong> {{ page.source }}-10.G-ErrorPrevention
 <h4 id="identify-content">Identify Content</h4>
-<p id="d10gIC">Document that causes legal commitments or financial transactions for the user to occur, that modify or delete user-controllable data in data storage systems, or that submit user test responses.</p>
+<p id="d10gIC">{% if page.source == "Web" %}Page{% elsif page.source == "Doc" %}Document{% endif %} that causes legal commitments or financial transactions for the user to occur, that modify or delete user-controllable data in data storage systems, or that submit user test responses.</p>
 
 <h4 id="test-instructions">Test Instructions</h4>
 <ol id="d10gTI">

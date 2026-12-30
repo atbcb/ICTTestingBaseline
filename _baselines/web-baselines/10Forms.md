@@ -4,10 +4,47 @@ order-number: 11
 toc-group: baseline-web
 banner-title: "Baseline for Web"
 source: Web
- ---
- ## 10. Forms
+---
 
-### Accessibility Requirements
+## 10. Forms
+
+ <!-- ### Accessibility Requirements -->
+{% include baseline-segments/acc-reqs/10-forms-acc-reqs.md %}
+
+<!-- ### Test Method Rationale -->
+{% include baseline-segments/test-method-rationales/10-forms-tmr.html %}
+
+<!-- ### Limitations, Assumptions, or Exceptions -->
+{% include baseline-segments/lim-assmpt-except/10-forms-lae.md %}
+
+<!-- ### 10.A Test Procedure for Form Names -->
+{% include baseline-segments/tests/10A-formname.html %}
+
+<!-- ### 10.B Test Procedure for Form Descriptive Labels -->
+{% include baseline-segments/tests/10B-formdescriptivelabel.html %}
+
+<!-- ### 10.C Test Procedure for On Input -->
+{% include baseline-segments/tests/10C-oninput.html %}
+
+<!-- ### 10.D Test Procedure for Error Identification -->
+{% include baseline-segments/tests/10D-erroridentification.html %}
+
+<!-- ### 10.E Test Procedure for Form Has A Visible Label -->
+{% include baseline-segments/tests/10E-formhaslabel.html %}
+
+<!-- ### 10.F Test Procedure for Error Suggestion -->
+{% include baseline-segments/tests/10F-errorsuggestion.html %}
+
+<!-- ### 10.G Test Procedure for Error Prevention (Legal, Financial, Data) -->
+{% include baseline-segments/tests/10G-errorprevention.html %}
+
+<!-- ### Advisory: Tips for streamlined test processes -->
+{% include baseline-segments/advisory/10-forms-adv.html %}
+
+<!-- ### WCAG 2.2 Techniques -->
+{% include baseline-segments/wcag-techs/10-forms-wcag.md %}
+
+<!-- ### Accessibility Requirements
 
 -   [WCAG2 SC: 1.1.1. Non-Text](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content) -- All non-text content that is presented to the user has a text alternative that serves the equivalent purpose, except for [specific] situations:
     - Controls, Input: If non-text content is a control or accepts user input, then it has a name that describes its purpose. (Refer to Success Criterion 4.1.2 for additional requirements for controls and content that accepts user input.)
@@ -214,3 +251,4 @@ The following sufficient techniques and/or common failures were considered when 
 -   [H65: Using the title attribute to identify form controls when the label element cannot be used](https://www.w3.org/WAI/WCAG22/Techniques/html/H65)
 -   [H71: Providing a description for groups of form controls using fieldset and legend elements](https://www.w3.org/WAI/WCAG22/Techniques/html/H71)
 -   [SCR19: Using an onchange event on a select element without causing a change of context](https://www.w3.org/WAI/WCAG22/Techniques/client-side-script/SCR19)
+ -->
