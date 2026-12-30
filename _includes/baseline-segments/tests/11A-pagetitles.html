@@ -1,0 +1,25 @@
+<h3 id="11a-test-procedure-for-document-titled">11.A Test Procedure for {% if page.source == "Web" %}Page Titled{% elsif page.source == "Doc" %}Document Titled{% endif %}</h3>
+
+<strong>Baseline Test ID:</strong> {{ page.source }}-11.A-{% if page.source == "Web" %}PageTitled{% elsif page.source == "Doc" %}DocumentTitled{% endif %}
+
+<h4 id="identify-content">Identify Content</h4>
+<p id="11aIC">{% if page.source == "Web" %}Web page{% elsif page.source == "Doc" %}Document{% endif %}</p>
+
+<h4 id="test-instructions">Test Instructions</h4>
+{% if page.source == "Web" %}
+<ol id="11aTI">
+    <li id="11aTI-1">Check that a page <code>&lt;title&gt;</code> element is defined for the page. [SC 2.4.2]</li>
+    <li id="11aTI-2">Check that the page title describes the contents or purpose of the Web page. [SC 2.4.2]
+        <ol>
+            <li id="11aTI-2i">For pages within a Web site, the page title can be used to distinguish among the pages.</li>
+            <li id="11aTI-2ii">For documents or Web applications, the name of the document or Web application would be sufficient to describe the purpose of the page.</li>
+        </ol></li>
+</ol>
+{% elsif page.source == "Doc" %}
+<ol id="11aTI">
+    <li id="11aTI-1">Check that the document's Title property is defined for the document. [SC 2.4.2]</li>
+    <li id="11aTI-2">Check that the document title describes the contents or purpose of the document. [SC 2.4.2]</li>
+</ol>
+{% endif %}
+<h4 id="test-results">Test Results</h4>
+<p id="11aTR">If any of the above checks fail, then Baseline Test {{ page.source }}-11.A-{% if page.source == "Web" %}PageTitled{% elsif page.source == "Doc" %}DocumentTitled{% endif %} fails.</p>
