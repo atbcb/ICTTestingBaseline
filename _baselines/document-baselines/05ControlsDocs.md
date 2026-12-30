@@ -3,9 +3,42 @@ title: "5. User Controls (Docs)"
 order-number: 6
 toc-group: baseline-docs
 banner-title: "Baseline for Documents"
+source: Doc
 ---
 
 ## 5. User Controls
+<!-- ### Accessibility Requirements -->
+{% include baseline-segments/acc-reqs/05-controls-acc-reqs.md %}
+
+<!-- ### Test Method Rationale -->
+{% include baseline-segments/test-method-rationales/05-controls-tmr.html %}
+
+<!-- ### Limitations, Assumptions, or Exceptions -->
+{% include baseline-segments/lim-assmpt-except/05-controls-lae.md %}
+
+<!-- ### 5.A Test Procedure for Control Name -->
+{% include baseline-segments/tests/5A-controlname.html %}
+
+<!-- ### 5.B Test Procedure for Control Role -->
+{% include baseline-segments/tests/5B-controlrole.html %}
+
+<!-- ### 5.C Test Procedure for Control State -->
+{% include baseline-segments/tests/5C-controlstate.html %}
+
+<!-- ### 5.D Test Procedure for Control Value -->
+{% include baseline-segments/tests/5D-controlvalue.html %}
+
+<!-- ### Advisory: Tips for streamlined test processes -->
+{% include baseline-segments/advisory/05-controls-adv.html %}
+
+<!-- ### WCAG 2.2 Techniques -->
+{% include baseline-segments/wcag-techs/05-controls-wcag.md %}
+
+
+
+
+
+<!-- 
 
 ### Accessibility Requirements
 
@@ -127,3 +160,4 @@ Identify user controls for a distinct function. Exclude forms and links as these
 The following sufficient techniques and/or common failures were considered when developing this test procedure for this baseline requirement:
 
 -   [F20: Failure of Success Criterion 1.1.1 and 4.1.2 due to not updating text alternatives when changes to non-text content occur](https://www.w3.org/WAI/WCAG22/Techniques/failures/F20)
+ -->

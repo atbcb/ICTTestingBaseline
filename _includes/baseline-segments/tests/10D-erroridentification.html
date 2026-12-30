@@ -1,0 +1,25 @@
+<h3 id="10d-test-procedure-for-error-identification">10.D Test Procedure for Error Identification</h3>
+
+<strong>Baseline Test ID:</strong> {{ page.source }}-10.D-ErrorIdentification
+<h4 id="identify-content">Identify Content</h4>
+<p id="10dIC">Input form components with automatic error detection and notification.</p>
+
+<h4 id="test-instructions">Test Instructions</h4>
+<ol id="10dTI">
+    <li id="10dTI-1">Enter incorrect values in input form components in order to trigger automatic error detection that results in error notifications. <br> Examples include but are not limited to:
+        <ul>
+            <li>required fields</li>
+            <li>date (format)</li>
+            <li>state (abbreviations in an address)</li>
+            <li>password</li>
+        </ul></li>
+    <li id="10dTI-2">If an input error is automatically detected, check that the error notification meets all of the following [SC 3.3.1]:
+        <ul>
+            <li>the user is made aware of the error (whether immediately upon shifting focus away from the item in error or when trying to submit the form), and</li>
+            <li>the error is described to the user in text, and</li>
+            <li>the item that is in error is identified in text.</li>
+        </ul></li>
+</ol>
+
+<h4 id="test-results">Test Results</h4>
+<p id="10dTR">If any of the above checks fail, then Baseline Test {{ page.source }}-10.D-ErrorIdentification fails.</p>

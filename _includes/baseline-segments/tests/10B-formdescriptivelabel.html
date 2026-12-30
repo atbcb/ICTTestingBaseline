@@ -1,0 +1,17 @@
+<h3 id="10b-test-procedure-for-form-labels-descriptive">10.B Test Procedure for Form Labels Descriptive</h3>
+
+<strong>Baseline Test ID:</strong> {{ page.source }}-10.B-FormDescriptiveLabel
+
+<h4 id="identify-content">Identify Content</h4>
+<ol id="10bIC">
+    <li id="10bIC-1">Find all form components{% if page.source == "Web" %} that do not have <code>visibility:hidden</code> or <code>display:none</code>{% endif %}. Examples include buttons, text fields, radio buttons, checkboxes, {% if page.source == "Web" %}multi-select{% elsif page.source == "Doc" %}dropdown{% endif %} lists.</li>
+    <li id="10bIC-2">Find all instructions and cues (textual and graphical) that are related to form components, including groupings, order of completion, special conditions or qualifiers, format instructions, etc.</li>
+</ol>
+
+<h4 id="test-instructions">Test Instructions</h4>
+<ol id="10bTI">
+    <li id="10bTI-1">Check that provided labels (instructions and cues) for each form component describe purpose, inform users what input data is expected, and if applicable, what format is required. [SC 2.4.6]</li>
+</ol>
+
+<h4 id="test-results">Test Results</h4>
+<p id="10bTR">If any of the above checks fail, then Baseline Test {{ page.source }}-10.B-FormDescriptiveLabel fails.</p>

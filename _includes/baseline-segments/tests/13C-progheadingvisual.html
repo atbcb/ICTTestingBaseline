@@ -1,0 +1,13 @@
+<h3 id="13c-test-procedure-for-programmatic-headings-visual">13.C Test Procedure for Programmatic Headings Visual</h3>
+<strong>Baseline Test ID:</strong> {{ page.source }}-13.C-ProgHeadingVisual
+
+<h4 id="identify-content">Identify Content</h4>
+<p>Programmatically determined headings: <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>{% if page.source == "Web" %} or ARIA <code>role="heading"</code>{% endif %}.</p>
+
+<h4 id="test-instructions">Test Instructions</h4>
+<ol>
+  <li>Check that each programmatically determinable heading is also serving as a visual heading on the page. Content that is not a visual heading cannot have a role of heading. For example, heading markup should not be used for emphasis on an element that is not a heading for content after it. [SC 1.3.1]</li>
+</ol>
+
+<h4 id="test-results">Test Results</h4>
+<p>If the above check fails, then Baseline Test {{ page.source }}-13.C-ProgHeadingVisual fails.</p>
