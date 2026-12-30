@@ -8,7 +8,26 @@ source: Doc
 
 ## 8. Contrast
 
-### Accessibility Requirements
+<!-- ### Accessibility Requirements -->
+{% include baseline-segments/acc-reqs/08-contrast-acc-reqs.md %}
+
+<!-- ### Test Method Rationale -->
+{% include baseline-segments/test-method-rationales/08-contrast-tmr.html %}
+
+<!-- ### Limitations, Assumptions, or Exceptions -->
+{% include baseline-segments/lim-assmpt-except/08-contrast-lae.md %}
+
+<!-- ### 8.A Test Procedure for Contrast (minimum) -->
+{% include baseline-segments/tests/08A-contrastminimum.html %}
+
+<!-- ### Advisory: Tips for streamlined test processes -->
+{% include baseline-segments/advisory/08-contrast-adv.html %}
+
+<!-- ### WCAG 2.2 Techniques -->
+{% include baseline-segments/wcag-techs/08-contrast-wcag.md %}
+
+
+<!-- ### Accessibility Requirements
 
 -   [WCAG SC 1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) -- The visual presentation of text and images of text has a contrast ratio of at least 4.5:1, except for the following:
 
@@ -19,18 +38,6 @@ source: Doc
 ### Test Method Rationale
 
 This test is conducted to evaluate equal access to information for all users, including those who may experience difficulty in discerning between items with low contrast.
-
-<!-- ### Limitations, Assumptions, or Exceptions -->
-{% include baseline-segments/lim-assmpt-except/08-contrast-lae.md %}
-
-<!-- ### 8.A Test Procedure for Contrast (minimum) -->
-{% include baseline-segments/tests/08A-contrastminimum.html %}
-
-<!-- ### Advisory: Tips for Streamlined Test Processes -->
-{% include baseline-segments/advisory/08-contrast-adv.html %}
-
-<!-- ### WCAG 2.2 Techniques -->
-{% include baseline-segments/wcag-techs/08-contrast-wcag.md %}
 
 ### Limitations, Assumptions, or Exceptions
 
@@ -87,3 +94,4 @@ The following sufficient techniques and/or common failures were considered when 
 -   [F83: Failure of Success Criterion 1.4.3 and 1.4.6 due to using background images that do not provide sufficient contrast](https://www.w3.org/WAI/WCAG21/Techniques/failures/F83.html) with foreground text (or images of text)
 -   [G18: Ensuring that a contrast ratio of at least 4.5:1 exists between text (and images of text) and background behind the text](https://www.w3.org/WAI/WCAG22/Techniques/general/G18)
 -   [G145: Ensuring that a contrast ratio of at least 3:1 exists between text (and images of text) and background behind the text](https://www.w3.org/WAI/WCAG22/Techniques/general/G145)
+ -->

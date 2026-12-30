@@ -8,7 +8,25 @@ source: Doc
 
 ## 9. Flashing
 
-### Accessibility Requirements
+<!-- ### Accessibility Requirements -->
+{% include baseline-segments/acc-reqs/09-flashing-acc-reqs.md %}
+
+<!-- ### Test Method Rationale -->
+{% include baseline-segments/test-method-rationales/09-flashing-tmr.html %}
+
+<!-- ### Limitations, Assumptions, or Exceptions -->
+{% include baseline-segments/lim-assmpt-except/09-flashing-lae.md %}
+
+<!-- ### 9.A Test Procedure for Three Flashes or Below Threshold -->
+{% include baseline-segments/tests/09A-flashing.html %}
+
+<!-- ### Advisory: Tips for streamlined test processes -->
+{% include baseline-segments/advisory/09-flashing-adv.html %}
+
+<!-- ### WCAG 2.2 Techniques -->
+{% include baseline-segments/wcag-techs/09-flashing-wcag.md %}
+
+<!-- ### Accessibility Requirements
 
 -   [WCAG SC 2.3.1 Three Flashes or Below Threshold](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold) - Documents do not contain anything that flashes more than three times in any one second period, or the flash is below the [general flash and red flash thresholds](https://www.w3.org/TR/WCAG22/#dfn-general-flash-and-red-flash-thresholds).
 
@@ -32,15 +50,6 @@ This test addresses flashing caused by the content itself, including:
 -   Blinking elements that conform to this requirement are still required to conform to SC 2.2.2 Pause, Stop, Hide, if the blinking lasts longer than 5 seconds ([Baseline 21. Timed Events]({{site.baseurl}}/document-baselines/21TimedEventsDocs)).
 -   Note from SC 2.3.1:
     -   Note 1: Since any content that does not meet this success criterion can interfere with a user's ability to use the whole page, all content (whether it is used to meet other success criteria or not) must meet this success criterion. See Conformance Requirement 5: Non-Interference.
-
-<!-- ### 9.A Test Procedure for Three Flashes or Below Threshold -->
-{% include baseline-segments/tests/09A-flashes.html %}
-
-<!-- ### Advisory: Tips for Streamlined Test Processes -->
-{% include baseline-segments/advisory/09-flashing-adv.html %}
-
-<!-- ### WCAG 2.2 Techniques -->
-{% include baseline-segments/wcag-techs/09-flashing-wcag.md %}
 
 ### 9.A Test Procedure for Three Flashes or Below Threshold
 
@@ -85,3 +94,4 @@ The following sufficient techniques and/or common failures were considered when 
 
 -   [G19: Ensuring that no component of the content flashes more than three times in any 1-second period](https://www.w3.org/WAI/WCAG22/Techniques/general/G19)
 -   [G176: Keeping the flashing area small enough](https://www.w3.org/WAI/WCAG22/Techniques/general/G176)
+ -->
