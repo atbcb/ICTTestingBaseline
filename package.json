@@ -27,6 +27,6 @@
     "videojs-youtube": "^2.6.1"
   },
   "devDependencies": {
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.7"
   }
 }
